@@ -51,6 +51,11 @@ Burak SOFU
 
 ### Hardware setup
 
+- Breadboard
+- 2xHC-SR04 Ultrasonic Sensors
+- Arduino Uno
+- ESP 8266 Wifi Module
+
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-3.png)
 
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-4.png)
