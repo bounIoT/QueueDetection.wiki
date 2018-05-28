@@ -28,6 +28,10 @@ After analyzing data,  a slack bot will be used to convert results from server t
 
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-2.png)
 
+#### Students will be able to learn the state of the Dining Hall Queue from SlackBot:
+
+![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-slack.png)
+
 
 # Team Members
 
