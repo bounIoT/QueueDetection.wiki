@@ -24,6 +24,8 @@ If it senses a person under it, that means the queue is at least that long. Depe
 It will send this values to the server via wifi.
 After analyzing data,  a slack bot will be used to convert results from server to understandable format for students.
 
+![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-1.png)
+
 
 
 # Team Members
