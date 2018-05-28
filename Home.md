@@ -56,11 +56,13 @@ Burak SOFU
 - Arduino Uno
 - ESP 8266 Wifi Module
 
-![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-3.png)
-
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-4.png)
 
+![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-ultra.png)
+
 ### Flow of data 
+
+![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-flow.png)
 
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-nodered.png)
 
