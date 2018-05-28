@@ -60,7 +60,6 @@ Burak SOFU
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-nodered.png)
 
 ### Development Environment
-In this part, describe your development environment. Mainly,
-* Development Operating System such as ubuntu 16.04.1
-* Development tools(nodeJs, react, node-RED etc., mongoDB) with exact version such as node-RED v0.17
-* System Configurations for each file existing in Repository
+
+* Development Operating: ubuntu 16.04.1
+* Development tools: NodeJS, npm, SlackAPI,Amazon AWS, Arduino IDE, C.
