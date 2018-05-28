@@ -56,6 +56,13 @@ Burak SOFU
 - Arduino Uno
 - ESP 8266 Wifi Module
 
+##### Connections
+
+- Ultrasonic 1 connected to Arduino Via Breadboard with TrigPin1 to input 12
+- TrigPin2 to input 4
+- EchoPin1 to input 11
+- EchoPin2 to input 3
+
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-4.png)
 
 ![](https://github.com/bounIoT/QueueDetection/blob/master/Pictures/490-ultra.png)
